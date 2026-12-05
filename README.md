@@ -28,7 +28,7 @@ Open-source tools built around deterministic arithmetic, fail-closed input valid
       </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/gencodiv/open-docket">Open Docket</a></strong> — <em>Go · Released on <code>main</code></em><br>
+      <strong><a href="https://github.com/gencodiv/open-docket">Open Docket</a></strong> — <em>Go</em><br>
       Offline B2B RFQ landed-cost comparison CLI using exact rational arithmetic (<code>math/big.Rat</code>), pack rounding, MOQ rules, freight, and explicit FX tables across table, JSON, and CSV outputs.
     </td>
   </tr>
@@ -41,7 +41,7 @@ Open-source tools built around deterministic arithmetic, fail-closed input valid
       </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/gencodiv/bobbin-works">Bobbin Works</a></strong> — <em>Rust · First release in review (<a href="https://github.com/gencodiv/bobbin-works/pull/1">PR #1</a>)</em><br>
+      <strong><a href="https://github.com/gencodiv/bobbin-works">Bobbin Works</a></strong> — <em>Rust</em><br>
       Finite-capacity production scheduling library and CLI over half-open UTC intervals, IANA daylight-saving shift materialization, downtime windows, and Theory of Constraints bottleneck detection.
     </td>
   </tr>
@@ -54,7 +54,7 @@ Open-source tools built around deterministic arithmetic, fail-closed input valid
       </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/gencodiv/open-stoop">Open Stoop</a></strong> — <em>Python · Massing engine in review (<a href="https://github.com/gencodiv/open-stoop/pull/2">PR #2</a>)</em><br>
+      <strong><a href="https://github.com/gencodiv/open-stoop">Open Stoop</a></strong> — <em>Python</em><br>
       Planar parcel massing engine in local metres that computes setback envelopes and compares candidate <code>slab</code> and <code>tower</code> massings against TAKS, KAKS, and height ceilings.
     </td>
   </tr>
@@ -67,7 +67,7 @@ Open-source tools built around deterministic arithmetic, fail-closed input valid
       </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/gencodiv/button-studio">Button Studio</a></strong> — <em>Python + NumPy · Baseline in review (<a href="https://github.com/gencodiv/button-studio/pull/1">PR #1</a>)</em><br>
+      <strong><a href="https://github.com/gencodiv/button-studio">Button Studio</a></strong> — <em>Python + NumPy</em><br>
       Deterministic signed-distance gauge over watertight outward-oriented 3D meshes with fail-closed geometry validation and exact triangle–triangle intersection checks.
     </td>
   </tr>
@@ -123,6 +123,6 @@ Watertight synthetic dress form (`2,306` vertices, `4,608` faces) with `+12 mm` 
 
 ## Engineering approach
 
-- **Deterministic outputs** — exact rational money (`open-docket`), integer minute intervals (`bobbin-works`), planar local metres (`open-stoop`), and `float64` BVH queries (`button-studio`) rather than approximate heuristics.
+- **Deterministic outputs** — exact rational money (`open-docket`), second-precision scheduling (`bobbin-works`), planar local metres (`open-stoop`), and `float64` BVH queries (`button-studio`).
 - **Fail-closed validation** — unknown input fields, self-intersecting rings, unprojected CRS exports, overlapping downtime, and non-manifold or inverted meshes fail explicitly at the boundary.
 - **Independent verification** — every repository documents hand-checkable acceptance examples alongside automated test suites.

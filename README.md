@@ -71,19 +71,6 @@ Open-source tools built around deterministic arithmetic, fail-closed input valid
       Deterministic signed-distance gauge over watertight outward-oriented 3D meshes with fail-closed geometry validation and exact triangle–triangle intersection checks.
     </td>
   </tr>
-  <tr>
-    <td width="56" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/patch-porter-mark-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="assets/patch-porter-mark.svg">
-        <img alt="Patch Porter mark" src="assets/patch-porter-mark.svg" width="40" height="40">
-      </picture>
-    </td>
-    <td>
-      <strong>Patch Porter</strong> — <em>TypeScript · Publication paused (local staging only)</em><br>
-      Unofficial fork of <a href="https://github.com/pingdotgg/t3code">T3 Code</a> exploring policy-bounded PR triage and checkpointed maintenance bots; public release is currently paused while local work continues.
-    </td>
-  </tr>
 </table>
 
 ---

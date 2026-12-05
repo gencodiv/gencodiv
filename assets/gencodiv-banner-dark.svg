@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 176" role="img" aria-label="Genco Divrikli — Open-source engineering tools">
+  <title>Genco Divrikli — Open-source engineering tools</title>
+  <defs>
+    <pattern id="pgrid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262D" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="798" height="174" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="796" height="172" rx="13" fill="url(#pgrid-dark)" opacity="0.5"/>
+  <text x="36" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#8B949E">GITHUB.COM/GENCODIV</text>
+  <text x="36" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.6" fill="#F0F6FC">Genco Divrikli</text>
+  <text x="36" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#9BA3B0">Deterministic CLI tools, geometric engines, and local-first software.</text>
+  <circle cx="42" cy="134" r="5" fill="#60A5FA"/><circle cx="64" cy="134" r="5" fill="#FB923C"/><circle cx="86" cy="134" r="5" fill="#2DD4BF"/><circle cx="108" cy="134" r="5" fill="#34D399"/><circle cx="130" cy="134" r="5" fill="#818CF8"/>
+  <text x="160" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.2" fill="#8B949E">Procurement · Scheduling · Zoning · 3D Geometry · Local Bots</text>
+  
+  <g transform="translate(584, 24)" opacity="0.92">
+    <rect x="0" y="0" width="180" height="128" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+    <path d="M16 32 H164 M16 64 H164 M16 96 H164" stroke="#21262D" stroke-width="1"/>
+    <rect x="22" y="24" width="50" height="14" rx="3" fill="#60A5FA"/>
+    <rect x="80" y="24" width="76" height="14" rx="3" fill="#FB923C" opacity="0.88"/>
+    <rect x="22" y="56" width="88" height="14" rx="3" fill="#2DD4BF"/>
+    <rect x="118" y="56" width="38" height="14" rx="3" fill="#34D399" opacity="0.88"/>
+    <rect x="22" y="88" width="62" height="14" rx="3" fill="#818CF8"/>
+    <rect x="92" y="88" width="64" height="14" rx="3" fill="#30363D"/>
+  </g>
+
+</svg>
